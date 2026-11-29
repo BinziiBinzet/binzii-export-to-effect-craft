@@ -6,7 +6,7 @@ bl_info = {
     "name": "Export: Effect Craft (.jsx)",
     "description": ("Export cameras, objects & camera tracking "
                     "3D markers to Effect Craft"),
-    "author": "Bartek Skorupa, Les Fées Spéciales",
+    "author": "Bartek Skorupa, Les Fées Spéciales, Binzii",
     "version": (1, 0, 0),
     "blender": (4, 2, 0),
     "location": "File > Export > Effect Craft (.jsx)",
