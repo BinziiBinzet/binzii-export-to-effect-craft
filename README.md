@@ -1,4 +1,4 @@
-# IO Export To Effect Craft
+# Binzii Export To Effect Craft
 
 This script is superseded by one at [Blender.org](https://developer.blender.org/diffusion/BAC/browse/master/io_export_after_effects.py) and is therefore deprecated. This is a version of https://developer.blender.org/diffusion/BAC/browse/master/io_export_after_effects.py updated to work with Blender 2.9. I fixed this before discovering the official and more robust update. This repo remains for those asking the same questions as I did.
 
