@@ -3,16 +3,15 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 bl_info = {
-    "name": "Export: Adobe After Effects (.jsx)",
+    "name": "Export: Effect Craft (.jsx)",
     "description": ("Export cameras, objects & camera tracking "
-                    "3D markers to Adobe After Effects CS3 and above"),
+                    "3D markers to Effect Craft"),
     "author": "Bartek Skorupa, Les Fées Spéciales",
-    "version": (0, 2, 3),
+    "version": (1, 0, 0),
     "blender": (4, 2, 0),
-    "location": "File > Export > Adobe After Effects (.jsx)",
+    "location": "File > Export > Effect Craft (.jsx)",
     "warning": "",
-    "doc_url": "https://archive.blender.org/wiki/2015/index.php/"
-               "Extensions:2.6/Py/Scripts/Import-Export/Adobe_After_Effects",
+    "doc_url": "",
     "category": "Import-Export",
 }
 
@@ -629,7 +628,7 @@ from bpy.props import StringProperty, BoolProperty, FloatProperty
 class IO_OT_export_after_effects(bpy.types.Operator, ExportHelper):
     """Export selected cameras and objects animation to After Effects"""
     bl_idname = "export.jsx"
-    bl_label = "Export to Adobe After Effects"
+    bl_label = "Export to Effect Craft"
     bl_options = {'PRESET', 'UNDO'}
     filename_ext = ".jsx"
 
