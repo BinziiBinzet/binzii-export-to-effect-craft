@@ -1,4 +1,4 @@
-# IO Export To After Effects
+# IO Export To Effect Craft
 
 This script is superseded by one at [Blender.org](https://developer.blender.org/diffusion/BAC/browse/master/io_export_after_effects.py) and is therefore deprecated. This is a version of https://developer.blender.org/diffusion/BAC/browse/master/io_export_after_effects.py updated to work with Blender 2.9. I fixed this before discovering the official and more robust update. This repo remains for those asking the same questions as I did.
 
@@ -8,7 +8,7 @@ NB. Not currently an add-on and will need to be run from script page of Blender.
 
 1. Select the objects and camera etc that you wish to export, and go to File>Export>Adobe After Effect (.jsx)
 2. Save the file.
-3. Open After Effects (Version > CS3)
+3. Open Effect Craft
 4. File>Scripts>Run Script File and select your file. It will ask you to name the comp. Any name will work
 5. Next, after it is done, go into the Project panel and open up your comp. Nulls objects and a camera should be there, matching the motion of the ones in blender.
 
