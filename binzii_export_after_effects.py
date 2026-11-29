@@ -749,15 +749,15 @@ class IO_OT_export_after_effects(bpy.types.Operator, ExportHelper):
 
 
 class IO_FH_export_after_effects(bpy.types.FileHandler):
-    bl_idname = "IO_FH_export_after_effects"
-    bl_label = "Adobe After Effects"
+    bl_idname = "IO_FH_export_effect_craft"
+    bl_label = "Effect Craft"
     bl_export_operator = "export.jsx"
     bl_file_extensions = ".jsx"
 
 
 def menu_func(self, context):
     self.layout.operator(
-        IO_OT_export_after_effects.bl_idname, text="Adobe After Effects (.jsx)")
+        IO_OT_export_after_effects.bl_idname, text="Effect Craft (.jsx)")
 
 
 def register():
